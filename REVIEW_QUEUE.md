@@ -1006,3 +1006,143 @@ acting on them, not just a title/search-snippet read.
 - No thread surfaced: Menivim Tower (678), Sifolux Tower (538), Toha Residential (573).
 - Url-backfill opportunity: "6 Sha'ul HaMelekh | 40 FL | Prop" ([thread](https://www.skyscrapercity.com/threads/tel-aviv-6-shaul-hamelekh-40-fl-prop.2432164/)) matches row 584 (40fl, Proposed, no url).
 - Found: 2026-10-25
+
+<!-- ===== Weekly sweep 2026-11-01 ===== -->
+
+## 16 HeHarash (Tel Aviv) — unsplit-tower
+- Row(s): 625 (currently: height:null, floors:24, status:"Proposed", no url)
+- Proposed change: add 39fl and 38fl rows, Proposed. Relabel 625 as the 24fl tower.
+- Evidence: a SkyscraperCity project list (search summary) reads "HeKharash 16 | Hoter-Yishai Partnership | MYS Architects | 39 FL; 38 FL; 24 FL | PROP". No dedicated thread URL surfaced.
+- Confidence: medium (list entry only; needs a Claude-in-Chrome check for the thread and current status).
+- Found: 2026-11-01
+
+## HaIrus EB (Tel Aviv) — unsplit-tower
+- Row(s): 624 (currently: height:null, floors:30, status:"Proposed", no url)
+- Proposed change: split into 3 rows at 30fl each, Proposed. Add the url once the thread is located.
+- Evidence: search summary of [Tel Aviv forum index, page 2](https://www.skyscrapercity.com/forums/tel-aviv.3541/page-2) lists HaIrus EB as 3x30 floors, proposed. A direct search for the thread found nothing.
+- Confidence: medium (index listing only).
+- Found: 2026-11-01
+
+## David Promenade Residences (Tel Aviv) — unsplit-tower + mixed pairing
+- Row(s): 719 (currently: height:102.0, floors:31, status:"Completed", has url t=1640198)
+- Proposed change: split into 2 rows, 102m/28fl and 111m/31fl. The current row appears to pair the shorter tower's height with the taller tower's floors. Keep Completed unless the thread says otherwise (the title revision says T/O, and it is an old thread).
+- Evidence: [thread](https://skyscrapercity.com/threads/tel-aviv-david-promenade-residences-102-m-111-m-28-fl-31-fl-t-o.1640198), same id as the row's stored url: "David Promenade Residences | 102 m + 111 m | 28 fl + 31 fl | T/O" (from the slug).
+- Confidence: high on the split; medium on the height-to-floor pairing, which assumes the title lists both in the same order.
+- Found: 2026-11-01
+
+## Asia House Renovation (Tel Aviv) — unsplit-tower
+- Row(s): 561 (currently: height:125.0, floors:30, status:"Approved", has url)
+- Proposed change: possibly split into 2 rows at 30fl/125m. The thread's OP describes two residential towers on top of the preserved building (178 apartments, 210 hotel rooms; Moshe Safdie with Bar-Orian). A poster also said the meeting notes don't make it clear the project was approved, so check the status too.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-asia-house-renovation-125-m-30-fl-approved.2333685/) (search summary). The title itself gives no tower count.
+- Confidence: low (needs a Claude-in-Chrome check).
+- Found: 2026-11-01
+
+## Hagag Tower vs H Infinity (Tel Aviv) — possible duplicate
+- Row(s): 772 "Hagag Tower" (180m/50fl, status:"Unknown", url t=1586516) and 501 "H Infinity" (197m/52fl, Topped Out, thread 1696265)
+- Proposed change: probably delete 772. Search results describe a 50fl + 6fl office wing at 180m by Hagag Group with Wardinon, and later title revisions read "H Infinity | 168m | 50fl+6fl | U/C" and "197 m | 52fl+6fl | T/O". This looks like one project under successive names and figures. Row 772's "Unknown" status is consistent with an orphaned early version. A third thread id (1586555, "H Infinity Tower 168m 50 fl") also exists.
+- Evidence: [t=1586516](https://skyscrapercity.com/showthread.php?t=1586516); [1586555](https://www.skyscrapercity.com/threads/tel-aviv-h-infinity-tower-168m-551ft-50-fl-u-c.1586555/); [1696265](https://www.skyscrapercity.com/threads/tel-aviv-h-infinity-197-m-551ft-52fl-6fl-t-o.1696265/).
+- Confidence: medium (needs a check that t=1586516 is the same site).
+- Found: 2026-11-01
+
+## Park Tzameret vs W-Tower (Tel Aviv) — possible duplicate
+- Row(s): 776 "Park Tzameret" (156m/46fl, Completed, no url) and 806 "W-Tower" (156m/46fl, Completed, has url)
+- Proposed change: probably delete 776. Its name is a neighbourhood, not a building, and its figures are identical to W-Tower, which stands in Park Tzameret. `audit.py` misses this because the names don't match. Same pattern as the "Tel-Aviv" row (586) queued 2026-10-25.
+- Evidence: RAW_DATA values; [W-Tower thread](http://www.skyscrapercity.com/showthread.php?t=1602591) gives 156m/46fl. No thread was found for a building called just "Park Tzameret".
+- Confidence: medium (strong data match; no thread confirms it).
+- Found: 2026-11-01
+
+## Daniel Tower TLV vs 7 HaYarkon (Tel Aviv) — possible duplicate
+- Row(s): 474 "Daniel Tower TLV" (25fl, Planned, has url) and 682 "7 HaYarkon" (102.5m/25fl, Proposed, has url)
+- Proposed change: a search summary quotes a poster asking whether the two threads are the same project and another saying the location looks the same or similar. The Daniel Tower thread also reportedly gives 25fl/102.5m, the same figures as 7 HaYarkon. If confirmed, merge into one row with the height and the most advanced status.
+- Evidence: [Daniel Tower thread](https://www.skyscrapercity.com/threads/tel-aviv-daniel-tower-tlv-25-fl-prep.2301568/); [7 HaYarkon thread](https://www.skyscrapercity.com/threads/tel-aviv-7-hayarkon-25-fl-102-5m-prop.2418011/).
+- Confidence: low (needs a Claude-in-Chrome check).
+- Found: 2026-11-01
+
+## Hadar Dafna VB (Tel Aviv) — unsplit-tower + unknown status
+- Row(s): 633 (currently: height:null, floors:27, status:"Unknown", has url t=1986072)
+- Proposed change: possibly 6 rows (30fl + 5x27fl), per the title quoted in search. The status needs setting. The only details found are old: Aura was chosen to build the first tower, with a permit expected and construction planned for 2018, and a later post says the project reverted to residential. Check the current state before splitting.
+- Evidence: [thread](http://www.skyscrapercity.com/showthread.php?t=1986072) (search summary: "Hadar Dafna VB | 30 fl + 5 x 27 fl").
+- Confidence: low.
+- Found: 2026-11-01
+
+## Six-8 / Carmelit Tower / 8 Herbert Samuel (Tel Aviv) — url and identity conflict
+- Row(s): 490 "Six-8" (18fl, Under Construction, url thread 2364567)
+- Proposed change: check what row 490 actually is. Its stored thread id, 2364567, also appears in search as "Carmelit Tower | 18 FL | Prep/Planned". Separately, a poster says "Six-8" is the marketing name for Herbert Samuel 6-8, whose thread (1647583) is "8 Herbert Samuel Towers | 20 + 23 FL | Prop". Either the row's name or its url may be wrong, and the U/C status has no support in the Carmelit title. If Herbert Samuel 6-8 is separate from row 490, it would be a new 2-tower project.
+- Evidence: [Carmelit Tower](https://www.skyscrapercity.com/threads/tel-aviv-carmelit-tower-18-fl-prep.2364567/); [8 Herbert Samuel Towers](https://www.skyscrapercity.com/threads/tel-aviv-8-herbert-samuel-towers-20-23-fl-prop.1647583/).
+- Confidence: low.
+- Found: 2026-11-01
+
+## Missing or conflicting floors in stored titles — data-integrity batch
+- Row(s): each row's own thread title supplies a value the row lacks or contradicts:
+  - **H Tower** (Tel Aviv, 726, 138m, floors:null): set floors to 31. [Thread](https://www.skyscrapercity.com/threads/tel-aviv-h-tower-138m-452ft-31f-completed.1583614/page-10) slug: "138m | 452ft | 31f | completed".
+  - **Bursa Parking Lot Tower** (Ramat Gan, 156, 500m, floors:null): set floors to 100. [Thread](https://www.skyscrapercity.com/threads/ramat-gan-bursa-parking-lot-tower-100-fl-500m-prop.2442731/) title: "100 fl | 500m | Prop". A commenter calls the design an early concept.
+  - **Electra Tower** (Tel Aviv, 736, 165m, floors:null): stored slug reads "169m | 45 fl | com". Set floors to 45 and check the height (165 vs 169). Slug only, not re-surfaced this run.
+  - **Rubinstein Giv'atayim Estate** (Givatayim, 5, 159m/40fl): stored slug reads "Ahuzat Givatayim, frmr Rubinstein Tower | 173 m | 40 fl | U/C". Check the height. Slug only and possibly older than the row's figure.
+- Proposed change: as listed.
+- Confidence: high for H Tower and Bursa Parking Lot; low for Electra Tower's height and for Rubinstein.
+- Found: 2026-11-01
+
+## Katsenelson Sheinkin EB (Givatayim) — new project
+- Row(s): none — new. It differs from Katzenelson EB (356), 13-31 Katzenelson (333), 88-92 Katzenelson (332) and 93-101 Katzenelson (64), but check it isn't an alternate name for one of them. The Katzenelson EB thread (356) sits at a Katzenelson/Sirkin/Shenkin junction.
+- Proposed change: add 2 rows, 38fl + 28fl, Approved.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/givatayim-katsenelson-sheinkin-eb-28-38-fl-approved-lpc.2380764/): "Givatayim | Katsenelson Sheinkin EB | 28, 38 FL | Approved LPC" (from the slug; the thread body wasn't readable).
+- Confidence: medium.
+- Found: 2026-11-01
+
+## 6 HeHarash (Tel Aviv) — new project
+- Row(s): none — new (16 HeHarash, 625, is a different address)
+- Proposed change: add 1 row, 30fl, Proposed. Mixed use (offices, residential, commercial), next to HaHagana rail station and the Purple Line. The poster notes that the renders disagree on height.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-6-heharash-30-fl-prop.2378980/): "Tel Aviv | 6 HeHarash | 30 fl | Prop".
+- Confidence: high on the title; status is several years old.
+- Found: 2026-11-01
+
+## Beit Nechasim (Tel Aviv) — new project
+- Row(s): none — new? (not found by name; check it isn't another name for a 40fl Proposed row such as Amot Insurance House, 712, or Bezeq HaHagana, 668)
+- Proposed change: add 1 row, 40fl, Proposed.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-beit-nechasim-40fl-prop.2330733/): "Tel Aviv | Beit Nechasim | 40fl | Prop" (from the slug).
+- Confidence: medium.
+- Found: 2026-11-01
+
+## Jabotinski 22 (Ramat Gan) — new project?
+- Row(s): none by this name. Possibly related to row 259 "Jabotinsky Le'an" (20fl, Proposed).
+- Proposed change: add 1 row, 36fl, Approved, unless it has been absorbed. The pending 2026-10-25 Jabotinsky Le'an entry quotes an April 2026 post saying the "22 Jabotinsky" proposal is no longer on Rabin Architects' site and should merge into Jabotinsky-HaMatmid-Le'an EB. This thread names the same architect (Rabin) and developer Shechter. Resolve the two entries together.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/ramat-gan-jabotinski-22-36fl-approved.2378243/): "Ramat Gan | Jabotinski 22 | 36fl | Approved".
+- Confidence: low (may be superseded).
+- Found: 2026-11-01
+
+## Smaller new-project leads (2026-11-01) — new project
+- Row(s): none — new. None were found in RAW_DATA, and none has a located thread of its own:
+  - **Burma EB** (Tel Aviv): "4x7-15 FL | Approved", range only, per [Tel Aviv forum index, page 2](https://www.skyscrapercity.com/forums/tel-aviv.3541/page-2).
+  - **Ahuzat HaNassi Towers** (Rehovot): 3 towers at 29fl each, per a list in [The Tallest Towers in Israel](https://www.skyscrapercity.com/threads/the-tallest-towers-in-israel.1892268/page-9). No status given.
+- Proposed change: locate each thread via Claude in Chrome before adding anything.
+- Confidence: low.
+- Found: 2026-11-01
+
+## LXR Hotels & Curio Collection (Tel Aviv) — possible status drift
+- Row(s): 505 (currently: height:92.0, floors:22, status:"Under Construction", has url)
+- Proposed change: check whether U/C still holds. The same thread id (2345886) also appears as "85 M | 23 FL | Prep", and one comment reportedly says the project was cancelled. It's unclear which is newest.
+- Evidence: [U/C revision](https://www.skyscrapercity.com/threads/tel-aviv-lxr-hotels-resorts-curio-collection-by-hilton-92-m-22-fl-u-c.2345886/); [Prep revision](https://www.skyscrapercity.com/threads/tel-aviv-lxr-hotels-resorts-and-curio-collection-by-hilton-85-m-23-fl-prep.2345886/).
+- Confidence: low.
+- Found: 2026-11-01
+
+## Balfour 81 (Bat Yam) — missing height (incidental)
+- Row(s): 119 (currently: height:null, floors:26, status:"Planned", has url)
+- Proposed change: set height to 95.1m. Status still matches the "Prep" title, though a post expected construction to start in Q2 2024, so it may have moved on.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/bat-yam-balfour-81-26-fl-prep.2376950/) (search summary: "26 floors, 95.1 m and 5 underground basement levels").
+- Confidence: medium.
+- Found: 2026-11-01
+
+## Notes on earlier pending entries (2026-11-01)
+- Row(s) / entries affected; no new data change:
+  - **Masterpiece Bavli (499/930), 2026-10-18 entry**: HANDOFF.md's height-fill pass already confirmed 174.8m/48fl/U-C from a live title and a forum comment, so the suggested revert to 146m/Planned looks wrong. Likely drop that entry.
+  - **She (484), 2026-10-25 entry**: HANDOFF.md's 2026-09-15 entry cites a Sep 3, 2026 post ("very active site... slurry construction"), so U/C rests on a directly read post. Likely drop that entry.
+  - **Azrieli Town Residential (692), 2026-10-18 entry**: a title revision of the same thread reads "50+40 fl | 175+156m | office tower completed, residential T/O", which matches the current rows. Check which revision is newest before changing the status ([page 2](https://www.skyscrapercity.com/threads/tel-aviv-azrieli-town-50-40-fl-175-156m-573-515f-office-tower-completed-residential-t-o.1929095/page-2)).
+  - **Mandarin Oriental (470), 2026-10-11 batch**: a revision of the same thread reads "24 fl + 26 fl | 97m + 101m | U/C", so the "add a twin" fix may need different figures, not a copy ([thread](https://www.skyscrapercity.com/threads/tel-aviv-mandarin-oriental-hotel-residences-24-fl-26-fl-97m-101m-u-c.2286522/)).
+  - **Amot 1000 (new), 2026-09-20/24 entry**: a revision of the same thread reads "15 FL | U/C", not Planned ([thread](https://skyscrapercity.com/threads/rishon-lezion-amot-1000-15-fl-u-c.2221658)).
+- Found: 2026-11-01
+
+## Checked this run, no change needed — for the record (2026-11-01)
+- **Status still matches**: HaAtad Tower (594, Approved; 161m comes from the final details post, although the title says 165m), Bursa Parking Lot Tower (156, Prop), 7 HaYarkon (682, Prop), Ybox Gat Rimon (464/927, a "41 fl U/C, 41 fl approved" revision matches both rows), Asia House (561, Approved in the title; see its entry above).
+- **Not re-flagged**: Beyond Residential's (794) "T/O" title. HANDOFF.md's 2026-09-15 entry deliberately set Approved from a direct thread read. Eshkol 109 (466): an older "40+10 approved" revision surfaced, but 42fl/U-C was confirmed live on 2026-09-15.
+- **No thread surfaced**: Elifelet East (697), Phoenix Towers (696), Insurance companies towers (492/904/905), 23-27 HaYarkon (685), Rothschild Bat Yam (118), Jabotinsky-Yosefi EB (80), Soho Tel Aviv Tower (522).
+- Found: 2026-11-01
