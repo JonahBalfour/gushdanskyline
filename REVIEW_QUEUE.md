@@ -1146,3 +1146,76 @@ acting on them, not just a title/search-snippet read.
 - **Not re-flagged**: Beyond Residential's (794) "T/O" title. HANDOFF.md's 2026-09-15 entry deliberately set Approved from a direct thread read. Eshkol 109 (466): an older "40+10 approved" revision surfaced, but 42fl/U-C was confirmed live on 2026-09-15.
 - **No thread surfaced**: Elifelet East (697), Phoenix Towers (696), Insurance companies towers (492/904/905), 23-27 HaYarkon (685), Rothschild Bat Yam (118), Jabotinsky-Yosefi EB (80), Soho Tel Aviv Tower (522).
 - Found: 2026-11-01
+
+<!-- ===== Weekly sweep 2026-11-15 ===== -->
+
+## Yitzhak Sadeh E–B (Petah Tikva) — unsplit-tower (thread now located)
+- Row(s): 109 (currently: height:null, floors:33, status:"Approved", no url)
+- Proposed change: split into 5 rows at 32fl each and add the url. This updates the pending 2026-10-11 low-confidence entry, which had only the developer's "five residential towers" description and no thread. Floors 33 → 32 per the title. Status: the title says Prop, while the developer page cited on 10-11 says the zoning plan is fully authorized. Keep Approved unless the thread body says otherwise.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/petah-tikva-yitzhak-sade-eb-5x32-fl-prop.2380678/): "Petah Tikva | Yitzhak Sade EB | 5x32 FL | Prop" (residential EB, Auerbach Halevy Architects, with a commercial floor, per the search summary).
+- Confidence: high on 5 towers at 32fl; low on status (title Prop vs. our Approved).
+- Found: 2026-11-15
+
+## Enav Tower (pending new-project entry) vs Enav Bar Kochva (Bnei Brak) — possible duplicate
+- Row(s): 199 "Enav Bar Kochva" (58fl, Approved, url thread 2100721, slug "58 fl + 5 x 8 fl | Prep"). Also the pending 2026-09-20/24 "Enav Tower (Bnei Brak) — new project" entry.
+- Proposed change: check this before applying the Enav Tower entry. This run's search summary of the Enav Bar Kochva thread describes a 58-floor office tower on Jabotinsky plus 5x8fl residential blocks, replacing nine residential buildings with 153 apartments. That's the same nine-buildings/153-apartments description the Enav Tower entry quotes. The Enav Tower thread's own summary also notes the council approved 58 floors. These look like two threads for one project. If so, don't add a new row. Instead, update row 199 if the newer thread has better figures (61 vs 58fl tower; 5x6 vs 5x8fl low-rises) and pick one url.
+- Evidence: [Enav Bar Kochva thread](https://www.skyscrapercity.com/threads/bnei-brak-enav-bar-kochva-58-fl-5-x-8-fl-prep.2100721/); [Enav Tower thread](https://www.skyscrapercity.com/threads/bnei-brak-enav-tower-5x6-fl-1x61-fl-approved.2327705/) ("5x6 fl + 1x61 FL | Approved").
+- Confidence: medium (descriptions match closely; floor figures differ slightly).
+- Found: 2026-11-15
+
+## Acro tower (formerly Shevet Moshe tower) (Tel Aviv) — missing floors (incidental)
+- Row(s): 723 (currently: height:141.0, floors:null, status:"Completed", has url)
+- Proposed change: fill floors. Sources disagree. A 2012 post in the thread gives 140m/32fl, and a SkyscraperCity projects list gives "38 fl | 141m | U/C". Posters also cite 147m, which may be height above sea level. The thread title gives height only.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-acro-tower-formerly-shevet-moshe-tower-141m-completed.1632560/) (search summary).
+- Confidence: low (32 vs 38; needs a Claude-in-Chrome check).
+- Found: 2026-11-15
+
+## Aura Tet VB (Givatayim) — possible match for "Aura Imagine" (unsplit) or new project
+- Row(s): possibly 147 "Aura Imagine" (35fl, Approved, no url)
+- Proposed change: a thread titled "Aura Tet VB | 3 x 35 fl, 1 x 25 fl | Approved" describes three 35-storey towers (~556 units) in the HaHistadrut area replacing existing buildings. Row 147 is a single 35fl Approved Aura project in Givatayim with no url. If it's the same project, split it into 3x35fl + 1x25fl and add the url. Otherwise add Aura Tet VB as a new 4-row project.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/givatayim-aura-tet-vb-3-x-35-fl-1-x-25-fl-approved.2108139/).
+- Confidence: medium on the thread's figures; low on whether it is row 147 (it's matched on developer, city, floors and status only).
+- Found: 2026-11-15
+
+## Ribal Carasso Towers (Tel Aviv) — missing heights (incidental)
+- Row(s): 845 (Tower 2, 45fl) and 846 (Tower 3, 41fl), both height:null. Tower 1 (524, 48fl) already has 156m.
+- Proposed change: a reply in the thread says municipal documents list all three towers as approved at 156m. If that's true, it could fill 845/846. Treat it with caution: 156m for both 41fl and 48fl suggests a height cap rather than actual heights. Status (Approved) still matches; Carasso estimates construction from 2026 to 2031.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-ribal-carasso-towers-41-45-48-fl-156-m-approved.2389954/) (search summary). One commenter also questioned whether renders show 2 towers, not 3.
+- Confidence: low.
+- Found: 2026-11-15
+
+## BIG Complex (Ness Ziona) — new project
+- Row(s): none — new (the only Ness Ziona row found is "Landa and Vitania Campus", 42)
+- Proposed change: add, Planned (Prep). Mixed use (offices, retail, residential, assisted living), Maimon Group; design moved from MYS to BLK. The title gives 14 FL. A Hebrew status note quoted in the thread says tower 1 is occupied and towers 2–3 have excavation/shoring permits, so this is likely 3 buildings with mixed statuses rather than one.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/ness-ziona-big-complex-14-fl-prep.2380765/): "Ness Ziona | BIG Complex | 14 FL | Prep".
+- Confidence: medium on the title; low on the building count and statuses (older thread, ~4 years).
+- Found: 2026-11-15
+
+## Unik Afek (Rosh HaAyin) — new project
+- Row(s): none — new (the only Rosh HaAyin row seen is "Green City", 353)
+- Proposed change: add 4 rows at 17fl each, Under Construction per the title. It's an older thread id, so these are likely Topped Out/Completed by now. Mid-rise and outside the core cities, so add only if in scope.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/rosh-haayin-unik-afek-4-x-17-fl-u-c.2070371/): "Rosh HaAyin | Unik Afek | 4 x 17 fl | U/C".
+- Confidence: medium (title clear; status likely stale).
+- Found: 2026-11-15
+
+## Title revisions affecting earlier pending entries (2026-11-15)
+- Row(s) / entries affected; no new data change on its own:
+  - **HaMatmid EB (18), pending 2026-09-25 split entry (50+30fl Approved LPC)**: this run's search returned the same thread id (2331649) under the slug "hamatmid-eb-2x35-fl-planning". It's unclear which revision is newer. If 2x35 is current, the split should be 2x35fl Planned, not 50+30 Approved ([thread](https://www.skyscrapercity.com/threads/ramat-gan-hamatmid-eb-2x35-fl-planning.2331649/)). Another search summary still quotes "50 + 30 floors… approved in the LPC", so a Claude-in-Chrome check is needed.
+  - **62 Yehuda Halevi (new), pending 2026-10-04 entry**: the thread now reads "45fl | Approved" (approved at a July 27 LPC meeting), not Prop ([thread](https://www.skyscrapercity.com/threads/tel-aviv-62-yehuda-halevi-45fl-approved.2378507/)).
+  - **Global Towers / Global Gold (12, 816, 817, 818)**: a revision of thread 1972498 reads "1 Completed, 1 T/O, 1 U/C, 2 Approved LPC". The "2 Approved LPC" part may bear on the long-open Global Gold Phase B item in CLAUDE.md ([thread](https://www.skyscrapercity.com/threads/petah-tikva-global-towers-32-36-fl-125-140m-1-completed-1-t-o-1-u-c-2-approved-lpc.1972498/)).
+  - **I M Givatayim (23), pending 2026-09-25 split entry**: another revision of the same thread reads "31 fl | T/O" ([thread](https://www.skyscrapercity.com/threads/givatayim-i-m-givatayim-fmr-central-heights-3-4-31-fl-t-o.2134196/)). Tower 2 may be Topped Out rather than U/C or Prep.
+  - **Duo TLV Towers (488/844, 200m/54fl Topped Out)**: a separate thread (id 2416663) reads "202m x 2 | 53 fl x 2 | U/C". It's probably an international-forum duplicate thread, but its figures differ slightly ([thread](https://www.skyscrapercity.com/threads/tel-aviv-duo-tlv-202m-x-2-663ft-x-2-53-fl-x-2-u-c.2416663/)).
+- Confidence: low across the board (revision order unknown).
+- Found: 2026-11-15
+
+## Audit flags checked this run, no change needed or no thread found — for the record (2026-11-15)
+- **ICR Herbert Samuel** (662/900) vs **10 Herbert Samuel** (728): false positive. ICR is already split into 2x26fl Approved (thread 2424291). 10 Herbert Samuel is a completed 80m/22fl building.
+- **Tel Aviv Towers** (771 = Tower 3 of 823/824/771/782) vs **Soho Tel Aviv Tower** (522): false positive. Different projects; Tel Aviv Towers is already split into 4 rows.
+- **Mika Towers** (328), **Gavriel Towers** (303), **Talpiot Towers** (271): not audit flags, but each looked like a lone "(Tower N)" row. All three have their sibling rows elsewhere in RAW_DATA (922, 874, 919), so nothing is missing. No threads surfaced for any of them.
+- No SkyscraperCity thread surfaced: Shalem complex (158; note that 35 Shalem, 167, and 16-18 Shalem, 354, also exist, so it may be worth a look), Le'om Towers (440), Aviv BeGivatayim (30), Oro Tower (731), Yitzhak Sadeh 34 (284).
+- Found: 2026-11-15
+
+## Status-drift sample checked, no drift found (2026-11-15) — for the record
+- **Still matching their current titles**: Sea Towers (811/812, "site prep"; kept Approved), Balfour Towers Bat Yam (813/814, Approved), U Towers / Masada 2-4 (43/783, Planned), Herzl Balfour Complex (363/947/948, Planned), NOHA / 17 HaShalom (515, U/C), Ribal Carasso (524/845/846, Approved), Yaakobi Y Garden / Y Premium (288, U/C; photo update 24/4/24), GO Yafo (519, U/C; an older "Prep" revision also exists), Sourasky north medical tower (567, U/C; excavation reported mid-2023), Bein Arim (560, Approved; posts report no start and talk of raising it to 120fl), Assembly Tel Aviv (517; a projects list shows status "?", consistent with Planned).
+- **No thread surfaced this run**: BST Towers (6/926), Aliyat Hanoar/Taas EB (10), Mala Towers (28/881), Sarfati Sea&Park (277), Khalmit Mega Project (315), True TLV / Dafna 505 (491).
+- Found: 2026-11-15
