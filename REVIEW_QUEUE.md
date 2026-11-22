@@ -1219,3 +1219,54 @@ acting on them, not just a title/search-snippet read.
 - **Still matching their current titles**: Sea Towers (811/812, "site prep"; kept Approved), Balfour Towers Bat Yam (813/814, Approved), U Towers / Masada 2-4 (43/783, Planned), Herzl Balfour Complex (363/947/948, Planned), NOHA / 17 HaShalom (515, U/C), Ribal Carasso (524/845/846, Approved), Yaakobi Y Garden / Y Premium (288, U/C; photo update 24/4/24), GO Yafo (519, U/C; an older "Prep" revision also exists), Sourasky north medical tower (567, U/C; excavation reported mid-2023), Bein Arim (560, Approved; posts report no start and talk of raising it to 120fl), Assembly Tel Aviv (517; a projects list shows status "?", consistent with Planned).
 - **No thread surfaced this run**: BST Towers (6/926), Aliyat Hanoar/Taas EB (10), Mala Towers (28/881), Sarfati Sea&Park (277), Khalmit Mega Project (315), True TLV / Dafna 505 (491).
 - Found: 2026-11-15
+
+<!-- ===== Weekly sweep 2026-11-22 ===== -->
+
+## HaTsela EB vs "Hatzela Towers" (Ramat Gan) — possible unsplit-tower / floors mismatch
+- Row(s): 265 "HaTsela EB" (currently: height:null, floors:28, status:"Approved", no url)
+- Proposed change: a SkyscraperCity listing (Ramat Gan tag page) reads "Ramat Gan | Hatzela Towers | 43 + 37 + 16 fl | approved". It quotes a Hebrew note that the district committee validated the "Hatzela Complex" plan, which had been in the works for 15 years. The site is in north Ramat Gan, between Hatzela, Ha'amal and HaPodim streets. If row 265 is this project, split it into 3 rows (43fl, 37fl, 16fl), all Approved. The current 28fl doesn't match any of the three, so its source needs checking too. Before applying, confirm that row 265's coordinates (32.06366, 34.81991) are actually on HaTsela St. They look further south than "north Ramat Gan".
+- Evidence: [Ramat Gan tag listing](https://www.skyscrapercity.com/tags/ramat-gan/) (search summary). No dedicated thread URL surfaced.
+- Confidence: low (listing only; the match to row 265 is by name only; needs a Claude-in-Chrome check for the thread).
+- Found: 2026-11-22
+
+## Market Towers (Petah Tikva) — unsplit-tower
+- Row(s): 379 "Market Towers" (single row; flagged by `audit.py` as unsplit)
+- Proposed change: possibly split into 2 rows, both 100m/30fl. A SkyscraperCity list of Tel Aviv-area skyscrapers has "Market Tower1 | 100 m | 30 fl | u/c" and a second tower with the same figures. The list is undated, so U/C may be stale (likely Completed by now). This would also fill the height if row 379 lacks one.
+- Evidence: search summary of a SkyscraperCity Tel Aviv-area tower list (surfaced alongside [the Tel Aviv projects thread, page 52](https://www.skyscrapercity.com/showthread.php?page=52&t=191875)). No dedicated thread found.
+- Confidence: low (old list entry only; needs a Claude-in-Chrome check).
+- Found: 2026-11-22
+
+## Ayala Towers (Beer Yaakov) — note on the long-open inconclusive item
+- Row(s): 63 (currently: floors:18, status:"Completed", has url thread 2167474)
+- Proposed change: no new change; this adds evidence to the open CLAUDE.md item and the 2026-10-18 non-SkyscraperCity lead. This run's search summary of the row's own thread says its title was changed to describe two 18-floor towers, and that the project isn't complete yet. Together with Ashtrom's "two 17-story office towers" page, this points to splitting into 2 rows at 18fl. Status may need to go back from Completed to Under Construction or Topped Out.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/beer-yaakov-ayala-towers-18-fl-completed.2167474/) (stored slug still reads "18 fl | completed"; the title revision comes from the search summary).
+- Confidence: medium on 2 towers; low on status.
+- Found: 2026-11-22
+
+## People Tel Aviv = New Check Point HQ / Kremenetski (Tel Aviv) — note on the pending 2026-10-04 entry
+- Row(s): 553 "People Tel Aviv" (40fl, status "Unknown"). See the 2026-10-04 slug batch ("2x40 fl | App"; split and set Approved).
+- Proposed change: no new change, but this confirms that entry. The same thread id, 2437763, appears as both "New Checkpoint HQ Kremenetski Compound | 2x40fl | App" and "People Tel Aviv | New Checkpoint HQ Kremenetski | 2x40 fl | App". A forum post says it was approved at the 16.08.23 committee meeting at about 162–163m per tower, conditional on minor changes. When applying the split, the 162–163m could fill the heights. Also, don't add "Kremenetski" or "Check Point HQ" as a separate new project.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-people-tel-aviv-new-checkpoint-hq-kremenetski-2x40-fl-app.2437763/) (search summary).
+- Confidence: high on 2x40fl Approved; medium on the heights.
+- Found: 2026-11-22
+
+## Smaller leads from this run's discovery pass (2026-11-22) — new project (low)
+- Row(s): none — new? Both come from lists, not their own threads:
+  - **Atzmaut Tower** (Bat Yam): a Tel Aviv-Yaffo projects list has a Bat Yam "Atzmaut Tower" at 30fl, Approved. Check it isn't row 306 "7–9 Atzmaut Street" or part of "Atzmaut - Balfour E-B" (272).
+  - **Korazin Diamond Tower** (Givatayim): the same kind of list has "Korazin Diamond Tower | 100 m | 26 FL | Appd". This probably isn't a new project. It may be an older or alternative version of "Clal Korazin Tower" (208, 40fl Approved, thread title "40 fl | permits"). Recorded so it isn't re-discovered.
+  - Also seen: Savyon VB (Or Yehuda, 141) is reportedly now marketed as "Kai-Ma Towers" by Yuvalim. This is a possible rename only, not a data change.
+- Proposed change: locate dedicated threads via Claude in Chrome before adding anything.
+- Evidence: search summaries of [Tel Aviv-Yaffo projects list](https://skyscrapercity.com/showthread.php?p=130071122) and [Or Yehuda Savyon VB thread](https://www.skyscrapercity.com/threads/or-yehuda-savyon-vb-8-x-17-fl-t-o.2267716/).
+- Confidence: low.
+- Found: 2026-11-22
+
+## Audit flags checked this run, no change needed or no thread found — for the record (2026-11-22)
+- Retried with `allowed_domains=["skyscrapercity.com"]` (not `site:`). Still no SkyscraperCity thread surfaced for: Ben Zvi-Gaon Tower (708), Odis Complex (87) / Odis Compound (337), Tse'elim Complex (206), Colomb Complex (112), Migdal-Top Towers (760; the only Migdal-Top hit is the developer of Migdal Al HaPark in Ramat Gan), Dalia Complex (215), Start Towers (184), HaBiluim Complex (204), Maariv Printing House Compound (329; one Bat Yam post says plans for the "Dfus Maariv" site are well advanced, but gives no figures), Seirovan Compound (628), Hetzi Hinam Complex (351).
+- Nearly every audit unsplit-multi-tower and duplicate flag has now been checked by at least one sweep. The remaining ones need Claude-in-Chrome browsing rather than WebSearch.
+- Found: 2026-11-22
+
+## Status-drift sample checked, no drift found (2026-11-22) — for the record
+- **Still matching their current titles**: Shoham Tower (100, Approved), HaTikva-Ma'ale HaShoeva EB (256, Approved; a commenter notes the title's floor count was corrected once), Y Town (149, U/C; a forum member questioned the U/C source), Nir Nahum Complex (151/943/944, Planned), Clal Korazin Tower (208, Approved; title "permits").
+- C One (105): this run again surfaced "33 fl | Approved" and "35 fl | Approved" revisions of the same thread id. That's already covered by the 2026-10-11 low-confidence batch, so no new entry.
+- **No thread surfaced this run**: Rothschild Bat Yam (118), Minute Bat Yam (132), Sharonim Towers (176), Solomon Towers (194), HaHistadrut–Shenkar E–B (195), Enav New (227), Gan HaIr Tower (245), Life Tower (253), Eldar Tower (267), Atzmaut - Balfour E-B (272), Sarfati Sea&Park (277).
+- Found: 2026-11-22
