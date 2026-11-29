@@ -1270,3 +1270,103 @@ acting on them, not just a title/search-snippet read.
 - C One (105): this run again surfaced "33 fl | Approved" and "35 fl | Approved" revisions of the same thread id. That's already covered by the 2026-10-11 low-confidence batch, so no new entry.
 - **No thread surfaced this run**: Rothschild Bat Yam (118), Minute Bat Yam (132), Sharonim Towers (176), Solomon Towers (194), HaHistadrut–Shenkar E–B (195), Enav New (227), Gan HaIr Tower (245), Life Tower (253), Eldar Tower (267), Atzmaut - Balfour E-B (272), Sarfati Sea&Park (277).
 - Found: 2026-11-22
+
+<!-- ===== Weekly sweep 2026-11-29 ===== -->
+
+## Duplicate id 930 (Kalanit Towers Tower 4 / Masterpiece Bavli Tower 2) — data integrity
+- Row(s): `id:930` is used by both "Kalanit Towers (Tower 4)" (Kiryat Ono) and "Masterpiece Bavli (Tower 2)" (Tel Aviv). Ids 928 and 929 are each shared by "22–28 Eilat EB (Tower 2/3)" and "Kalanit Towers (Tower 2/3)".
+- Proposed change: renumber one member of each colliding pair to unused ids. Note that CLAUDE.md's Outstanding item says 930 collides with an Eilat row. In fact the Eilat EB uses only 928/929, and 930's other user is Masterpiece Bavli. The dedicated renumbering pass should cover all three ids and then scan for any further collisions.
+- Evidence: RAW_DATA, read directly this run (Masterpiece Bavli Tower 2 sits next to id 499; Kalanit Towers 928–931 are near the end of the array).
+- Confidence: high.
+- Found: 2026-11-29
+
+## Ashira (Eshkol 101) (Tel Aviv) — floors mismatch + better thread
+- Row(s): 462 (Tower 1, 70m/15fl, U/C) and 959 (Tower 2, 136m/34fl, U/C), plus low-rises 976/977 (7fl/8fl)
+- Proposed change: floors 15 → 16 and 34 → 35. Every title revision of the stored thread (id 2393181) reads "35+16 FL | 136m/70m", and a newer dedicated thread reads "Ashira by Avisror | Eshkol 101 | 8, 16, 35 floors | U/C". That newer thread also confirms our U/C status. Consider switching the url to it.
+- Evidence: [stored thread](https://www.skyscrapercity.com/threads/tel-aviv-ashira-eshkol-101-35-16-fl-136m-70m-prep.2393181/) (revisions "Prep" and "Approved"); [U/C thread](https://www.skyscrapercity.com/threads/tel-aviv-ashira-by-avisror-eshkol-101-8-16-35-floors-u-c.2420673/). The OP describes two towers (35fl, 16fl) and two 7- and 8-floor buildings, 406 units in all.
+- Confidence: high on floors; medium on which thread to link.
+- Found: 2026-11-29
+
+## Castro Towers (Bat Yam) — floors check
+- Row(s): 330 (Tower 1) and 869 (Tower 2), both 40fl Approved
+- Proposed change: the thread title reads "2 x 38-40 fl", but both rows say 40. A post quoting the plan describes two 38-storey residential towers (1 commercial + 6 office + 31 residential floors each) over a 7-storey employment building. Possibly 38fl each, or 38 + 40. A later post says the design was revised, so check it before changing.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/bat-yam-castro-towers-2-x-38-40-fl-approved.2108129/) (search summary).
+- Confidence: medium.
+- Found: 2026-11-29
+
+## Da Vinci Towers (Tel Aviv) — floors/height conflict
+- Row(s): 483 (North) and 795 (South), both 155.2m/42fl Completed
+- Proposed change: none until checked. The thread title says "154 m | 2 x 44 fl | Completed", and an older revision says "150m | 2 x 44 fl". Posters disagree on the floor count, citing 40, 42 and 44. A tallest-towers list gives 160m/44fl. Our 155.2m/42fl matches neither title figure.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-da-vinci-towers-154-m-2-x-44-fl-completed.1587728/).
+- Confidence: low (needs a Claude-in-Chrome check of the final posts).
+- Found: 2026-11-29
+
+## Zeituni Park HaYam (Bat Yam) — second thread found; confirms pending split
+- Row(s): 279 (30fl, Topped Out, url thread 2422406)
+- Proposed change: no new data change. This adds to the 2026-09-25 slug-list item ("Zeituni 2 x 30"): split into 2 rows at 30fl. Search also surfaced a separate, older thread, "Zeitouni Park HaYam | 2 x 29 fl | U/C" (id 2315831), for the same project. It isn't a new project, so don't add it. Developer text quoted in the 2422406 thread says Tower 1 started 10/2021 and was completed in 2024, and that permits were received for Tower 2. That suggests Tower 1 is Completed and Tower 2 is U/C or Approved, not both Topped Out. One revision of the 2422406 slug is prefixed "netanya-", which looks like a slug typo; the current slug says bat-yam.
+- Evidence: [current thread](https://www.skyscrapercity.com/threads/bat-yam-zeituni-park-hayam-2-x-30-fl-t-o.2422406/); [older thread](https://www.skyscrapercity.com/threads/bat-yam-zeitouni-park-hayam-2-x-29-fl-u-c.2315831/).
+- Confidence: high on 2 towers; low on per-tower status.
+- Found: 2026-11-29
+
+## Symphony Tower (Holon) — floors mismatch
+- Row(s): 35 (25fl, Topped Out, has url)
+- Proposed change: floors 25 → 24, per the title. Topped Out is plausibly ahead of the title's U/C, since the status was changed to U/C on 03.01.24 per the thread, so keep it.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/holon-symphony-tower-24-fl-u-c.2380251/): "Holon | Symphony Tower | 24 FL | U/C" (101 units, Kiryat Sharett).
+- Confidence: medium (unclear where our 25 came from).
+- Found: 2026-11-29
+
+## Weizmann Institute Student Housing (Rehovot) — status/floors conflict
+- Row(s): 44 (16fl, Topped Out, has url)
+- Proposed change: the stored thread is titled "Weizmann Inst. Dorms | 17 FL | Approved". A poster there said nothing appeared to be happening on the site (HaNasi/Herzl corner). Our "Topped Out" has no support in the title, and 16 vs 17fl also differs. Possibly Topped Out → Approved and 16 → 17, unless a later post shows construction.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/rehovot-weizmann-inst-dorms-17-fl-approved.2143610/) (search summary).
+- Confidence: low.
+- Found: 2026-11-29
+
+## Utopia (Eshkol 103) (Tel Aviv) — floors conflict
+- Row(s): 629 (70m/16fl) and 935 (136m/35fl), both Proposed
+- Proposed change: none yet. A Tel Aviv projects list gives "Nahmias Towers (Eshkol 103) | 37 FL; 17 FL" with status unknown, which differs from the thread's 35+16. The 35+16 / 136m+70m figures are identical to Ashira (Eshkol 101), so check whether the Utopia thread copied Ashira's figures.
+- Evidence: [Utopia thread](https://www.skyscrapercity.com/threads/tel-aviv-utopia-eshkol-103-35-16-fl-136-70-m-prop.2393905/); Tel Aviv projects list (search summary of [page 142](https://www.skyscrapercity.com/threads/tel-aviv-projects-construction.191875/page-142)).
+- Confidence: low.
+- Found: 2026-11-29
+
+## Marom Negba (Ramat Gan) — new project
+- Row(s): none — new? It wasn't found by name. "52-56 Negbah" (360, 21fl Proposed) and "Negba Bar Kochva" (357, 8fl) are different. Check that it isn't stored under a developer or marketing name.
+- Proposed change: add 4 rows at 32fl each (the first at 105m), residential, Kaiser Lekner Architects. The title says U/C, with construction starting in 2013, so they are very likely Completed by now. Status needs checking.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/ramat-gan-marom-negba-105-m-32-fl-u-c.1647567/): "Ramat Gan | Marom Negba | 105 m | 32 fl | U/C". The search summary says it's the first of four towers, each listed at 32fl.
+- Confidence: medium (title clear; tower count from the summary; status stale).
+- Found: 2026-11-29
+
+## Mikve Israel Towers (Holon) — new project (low)
+- Row(s): none — new? It may be the same project as Krause Towers (373/876, 2x30fl Holon). One forum post headed "Mikve Israel Towers 2 x 28 fl" appears inside the Krause Towers thread.
+- Proposed change: if separate, add 2 rows at 28fl. Older project lists show "Mikve Israel Towers | 2 x 28 fl | appd" and "Tower1 | 28 fl | u/c". A district-court item mentions a tender for 222 apartments.
+- Evidence: search summaries of [Krause Towers thread](https://www.skyscrapercity.com/threads/holon-krause-towers-2-x-30-fl-u-c.1687533/) and [Holon and Bat Yam Projects thread](https://www.skyscrapercity.com/threads/holon-and-bat-yam-projects-thread.1311061/page-54). No dedicated thread found.
+- Confidence: low.
+- Found: 2026-11-29
+
+## Tara Towers (Tel Aviv) — possible floors drift
+- Row(s): 475/841/842 (3x 240m/55fl) and 843 (40fl), all Approved
+- Proposed change: none yet. A revision of the same thread id (1647381) reads "Tara Towers | 4 x 65 FL | Appd" (Yashar Architects). If that's the newer revision, it would be 4 towers at 65fl rather than 3x55 + 40. Another post mentions a fifth tower on a separate plot. Status (Approved) matches either way.
+- Evidence: [stored revision](https://www.skyscrapercity.com/threads/tel-aviv-tara-towers-3-x-240-m-m-3-x-55-fl-40-fl-approved.1647381/page-4); [other revision](https://www.skyscrapercity.com/threads/tel-aviv-tara-towers-4-x-65-fl-appd.1647381/).
+- Confidence: low (revision order unknown; needs the live title).
+- Found: 2026-11-29
+
+## Levanda Tower / Eldan Tower (Tel Aviv) — status/name check + height
+- Row(s): 463 (29fl, Topped Out, url thread 1956043)
+- Proposed change: the same thread id appears as "Eldan Tower | 29 fl | Prep", "Eldan Tower | 29 fl | Approved" and "Levanda Tower | 29 fl | U/C". None of them says T/O, and the order is unclear. Posters note that the 29 floors include 8 basement floors (~21 above ground). A permit-based post gives a total height of 71.55m. Possibly floors 29 → 21 and height → 71.55m, keeping Topped Out only if a recent post supports it.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/tel-aviv-levanda-tower-29-fl-u-c.1956043/) (search summary).
+- Confidence: low.
+- Found: 2026-11-29
+
+## Notes on earlier pending entries (2026-11-29)
+- **Dofen HaKirya (600), pending 2026-10-11 entry (4 x 55–60fl)**: a revision of the same thread id (1897436) now has the slug "dofen-hakirya-2x55-60-proposed". That's 2 towers, not 4. Check the live title before applying the 4-row split ([thread](https://www.skyscrapercity.com/threads/tel-aviv-dofen-hakirya-2x55-60-proposed.1897436/)).
+- **Acro Business Campus (new), pending 2026-10-04 entry**: a revision of the same thread now reads "13, 11, 9 fl | Completed" (per a search summary), so add it as Completed, not T/O.
+- **"Atzmaut Tower" (Bat Yam), 2026-11-22 lead**: still no dedicated thread. Note that row 317 "Ha'Atsmaut Tower" (Bat Yam, 37fl Proposed, no url) is another candidate match besides rows 306/272.
+- **C One (105)**: search again showed "35 fl | Approved" as a title revision. Already covered by the 2026-10-11 batch.
+- Found: 2026-11-29
+
+## Checked this run, no change needed — for the record (2026-11-29)
+- **Audit flags**: nearly all were already checked by earlier sweeps (see 2026-10-04 to 11-22 records). No new unsplit or duplicate flags appeared in this run's `audit.py` output beyond those. Migdalei Rakafot (302/789): the title says "2 x 29 fl", but a later reply says it's 2 x 28, matching our rows, so no change. Denmark Complex (76): still no thread.
+- **Status still matches the current title**: Kikar Atarim Towers (635/879, Approved; posts mention objections and a court case, but no drift), Aminadav Towers Stage 2 (626/954/955, Approved), 41-43 Yehuda HaLevi (670, Approved; ~160m above ground), 32 HaRakevet (671, Approved LPC 07.12.22), Keren HaKirya Towers (591/847–849, Approved; a second thread, 1788133, has the same figures), Ambassador Hotel (749, Approved; posts say no start), Avenue One (15, Approved), Zohi Tel Aviv (574/936–938, Approved LPC 28.08.24), Beit Amot Mishpat (508, Approved; Amot was "planning for a building permit" as of Q2 2024), Colony Beach New Wing (228, title "36 fl | Planned").
+- **No thread surfaced**: Elifelet East (697), HaNahala Tower (630), Eshkol 108 (593; searches returned only Ashira results).
+- **Discovery queries with nothing new**: Tel Aviv, Ramat Gan, Petah Tikva, Bnei Brak, Givatayim, Rishon LeZion and Kiryat Ono/Or Yehuda variants. Every hit was already in RAW_DATA or the queue. Skipped as a masterplan: "Bat Yam | Northern Entrance Master Plan | Planned" ([thread](https://www.skyscrapercity.com/threads/bat-yam-northern-entrance-master-plan-planned.2437469/)).
+- Found: 2026-11-29
