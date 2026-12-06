@@ -1370,3 +1370,47 @@ acting on them, not just a title/search-snippet read.
 - **No thread surfaced**: Elifelet East (697), HaNahala Tower (630), Eshkol 108 (593; searches returned only Ashira results).
 - **Discovery queries with nothing new**: Tel Aviv, Ramat Gan, Petah Tikva, Bnei Brak, Givatayim, Rishon LeZion and Kiryat Ono/Or Yehuda variants. Every hit was already in RAW_DATA or the queue. Skipped as a masterplan: "Bat Yam | Northern Entrance Master Plan | Planned" ([thread](https://www.skyscrapercity.com/threads/bat-yam-northern-entrance-master-plan-planned.2437469/)).
 - Found: 2026-11-29
+
+<!-- ===== Weekly sweep 2026-12-06 ===== -->
+
+## Sde Dov 3209 (Tel Aviv) — unsplit-tower + mixed pairing (resolves part of the 2026-10-25 batch)
+- Row(s): 507 (currently: height:138.8, floors:6, status:"Approved")
+- Proposed change: split into 3 rows: a 40fl/138.8m tower plus 2x 6fl buildings, all Approved. Move the 138.8m height off the 6fl row (507) onto the new 40fl row. This resolves the "Sde Dov 3209: 138.8m / 6fl" line in the 2026-10-25 "Implausible height-for-floors rows" batch.
+- Evidence: the Tel Aviv area projects list (search summary of the [Tel Aviv forum index](https://www.skyscrapercity.com/forums/tel-aviv.3541/) and the [Sde Dov Redevelopment thread](https://www.skyscrapercity.com/threads/tel-aviv-sde-dov-redevelopment-approved.2393902/)) gives "Tel Aviv | Sde Dov 3209 | 40 + 2x6 FL | 138.8m | Approved". The same list has neighbouring plot 3208 as Prop. No dedicated thread URL for plot 3209 surfaced.
+- Confidence: medium (the figures are exact and explain the bad pairing, but they come from a list entry rather than the plot's own thread; one summary dated the list post several years back).
+- Found: 2026-12-06
+
+## Savyon Ramat Gan V-B (Ramat Gan) — unsplit-tower (resolves the 2026-10-04 floors note)
+- Row(s): 178 (currently: height:null, floors:53, status:"Proposed", url slug "38 fl | Proposed")
+- Proposed change: add a second row, 38fl, Proposed. Keep 178 as the 53fl tower. The 2026-10-04 slug batch flagged "53 vs 38, check which is current". A title revision of the same thread id now reads "53 fl + 38 fl | Proposed", so both numbers are right and there are two towers. Consider updating the url to the newer slug. Developer Radco, Jabotinsky 151–153. Height: forum estimates only (~200m, or 220–230m from renders), so leave it null.
+- Evidence: [thread, current revision](https://www.skyscrapercity.com/threads/ramat-gan-savyon-ramat-gan-v-b-53-fl-38-fl-proposed.2331592/): "Ramat Gan | Savyon Ramat Gan V-B | 53 fl + 38 fl | Proposed"; [stored revision](https://www.skyscrapercity.com/threads/ramat-gan-savyon-ramat-gan-v-b-38-fl-proposed.2331592/) (same id 2331592).
+- Confidence: medium-high (the title is explicit; the order of revisions isn't confirmed, but "53 + 38" accounts for both earlier figures).
+- Found: 2026-12-06
+
+## Sha'ar HaMada (Rehovot) — status discrepancy
+- Row(s): 0 (currently: floors:18, status:"Topped Out", url slug "18 fl | U/C")
+- Proposed change: the thread title still reads "18 FL | U/C", and a poster there says the project "seems in deep freeze for now". Our "Topped Out" has no support in the title. Possibly Topped Out → Under Construction or On Hold, unless a later post shows it topped out.
+- Evidence: [thread](https://www.skyscrapercity.com/threads/rehovot-shaar-hamada-18-fl-u-c.2377988/) (search summary).
+- Confidence: low (post date unknown; needs a Claude-in-Chrome check of the latest posts).
+- Found: 2026-12-06
+
+## Ono Academic College tower (Kiryat Ono) — new project? (low)
+- Row(s): none found by name, but not checked exhaustively. This run had no Grep tool, so check app.jsx for an existing "Ono" row before adding.
+- Proposed change: if it's missing, add 1 row. A search summary lists a Kiryat Ono "Ono Academic College" tower at T/O. No floor count or thread URL surfaced.
+- Evidence: search summary of SkyscraperCity Kiryat Ono results (alongside the [Umami](https://www.skyscrapercity.com/threads/kiryat-ono-umami-6-x-32-fl-105-m-3-completed-1-t-o-1-u-c.2052282/) and [Kalanit Towers](https://www.skyscrapercity.com/threads/kiryat-ono-kalanit-towers-5-x-18-fl-completed.1673049/) threads). There's no direct link to the tower's own thread.
+- Confidence: low.
+- Found: 2026-12-06
+
+## Notes on earlier pending entries (2026-12-06)
+- **AIR Givatayim (49), pending 2026-09-25 split entry (3x24fl U/C)**: the same thread id (2332002) also appears as "Givatayim | HaHistadrut VB | 3x24 FL | Approved" (ICR, 333 apartments, near a Purple Line station). That's probably the project's earlier name and status. No conflict with the split, but don't add "HaHistadrut VB" as a separate new project ([thread](https://www.skyscrapercity.com/threads/givatayim-hahistadrut-vb-3x24-fl-approved.2332002/)).
+- **BIG Kaniel Towers (19/865–868), 2026-10-11 low-confidence batch**: a post in the thread says only two of the five towers will be 40fl and one will be 35fl, so "5x40" may overstate the floors. Another post cites a Facebook ad with a 2028 move-in date, which fits U/C (demolition, shoring and excavation are reported) ([thread](https://www.skyscrapercity.com/threads/petah-tikva-big-kaniel-towers-5x40-fl-prep.2377729/)).
+- **Umami (60), 2026-09-25 slug list ("6 x 32")**: title revisions read "3 Completed, 1 T/O, 1 U/C" and "2 Completed, 1 U/C". A Hebrew post quoted in the thread says 6 towers of 31 floors (742 units). When splitting, check 31 vs 32fl and give each tower its own status.
+- **The 5 - Katzenelson (66), 2026-09-25 slug list ("5 x 27")**: title revisions read "4 T/O, 1 U/C", "2 T/O, 3 U/C" and "Prep". A May 14, 2025 post says two towers are T/O. When splitting, the per-tower statuses need the live title.
+- Found: 2026-12-06
+
+## Checked this run, no change needed — for the record (2026-12-06)
+- **Audit flags**: this run's `audit.py` output (40 unsplit, 1 numbering gap, 77 duplicates, 0 mixed pairings, 72 missing heights) has no flags that earlier sweeps haven't already checked or recorded. The remaining unchecked duplicate pairs are numbered siblings (Eshkol, Sde Dov, Dafna, BSR Tower N, Sonol, BSR Tzameret) or obvious name-pattern false positives (MOMA / ROM / ME / NINE / Blue Tel Aviv; WAVE vs Savyonei Givat Shmuel). Skipped by design.
+- **Status still matches the current title**: Aura Pivko (4, U/C; a Gush Dan index listing from Apr 2026 shows "32+ fl | U/C"), Gindi Azar (192, U/C; the OP calls it "Hey BeIyar 10", Kfar Azar, 216 units), Arlozorov HaMatmid Simcha EB (189, Approved at the LPC on 11.9.24; a Hebrew report says "three towers of 55–60 floors", roughly consistent with the title), Bezalel towers (84, Prop; a poster suspects the developer isn't credible), IDE Tower (95, Prop; posts say the Ramat Gan LPC approved 120fl in April 2019, but the title still says Prop and posters say there's no developer), Aura Empire Tower (47, U/C; the title is unchanged, though the thread is old, so it may be stale).
+- **No thread surfaced this run**: BST Towers (6), Tidhar Giborim (38), Aliyat Hanoar/Taas EB (10), Mala Towers (28), Sharonim Towers (176).
+- **Discovery queries with nothing new**: Tel Aviv, Ramat Gan, Bat Yam, Petah Tikva, Holon, Bnei Brak, Givatayim, Rishon LeZion, Rehovot, Kiryat Ono variants, plus Tel Aviv EB / Jaffa. Every hit was already in RAW_DATA or the queue. Also seen and skipped: "Holon HaHadasha" (Har Hatzofim complex VB; signatures only, no floors) and a "Yoseftal EB" in Petah Tikva (approval mentioned in passing, no thread or floors).
+- Found: 2026-12-06
